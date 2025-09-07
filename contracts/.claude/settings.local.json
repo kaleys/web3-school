@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run deploy-ganache:*)",
+      "Bash(npx hardhat:*)",
+      "Bash(npm run:*)",
+      "Read(//Users/yinjialin/project/web3-school/client/**)",
+      "Read(//Users/yinjialin/project/web3-school/**)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
